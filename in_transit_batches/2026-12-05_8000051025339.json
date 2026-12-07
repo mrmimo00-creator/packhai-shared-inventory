@@ -1,0 +1,115 @@
+{
+  "batch_id": "2026-12-05_8000051025339",
+  "status": "in_transit",
+  "shipment_date": "2026-12-05",
+  "carrier": "速通物流",
+  "tracking_number": "8000051025339",
+  "package_count": 2,
+  "package_unit": "托",
+  "total_qty": 6100,
+  "quantity_unit": "盒",
+  "total_amount_rmb": 174870,
+  "items": [
+    {
+      "date": "2026-12-05",
+      "sku": "Blonde",
+      "qty": 540,
+      "expiry_date": "2027-10-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 15390,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Colombia",
+      "qty": 760,
+      "expiry_date": "2027-10-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 21660,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Espresso",
+      "qty": 1320,
+      "expiry_date": "2027-11-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 37620,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "House Blend",
+      "qty": 360,
+      "expiry_date": "2027-11-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 10260,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Pike Place",
+      "qty": 900,
+      "expiry_date": "2027-12-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 25650,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Guatemala",
+      "qty": 180,
+      "expiry_date": "2027-11-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 5130,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Breakfast",
+      "qty": 684,
+      "expiry_date": "2027-09-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 19836,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Italian Style",
+      "qty": 600,
+      "expiry_date": "2027-10-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 17400,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Ristretto",
+      "qty": 252,
+      "expiry_date": "2027-08-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 7308,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Starbucks vanilla",
+      "qty": 252,
+      "expiry_date": "2027-11-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 7308,
+      "status": "in_transit",
+      "source_sku": "vanilla"
+    },
+    {
+      "date": "2026-12-05",
+      "sku": "Starbucks caramel",
+      "qty": 252,
+      "expiry_date": "2027-10-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 7308,
+      "status": "in_transit",
+      "source_sku": "caramel"
+    }
+  ]
+}
