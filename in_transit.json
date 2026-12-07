@@ -54,5 +54,82 @@
     "qty": 648,
     "status": "in_transit",
     "batch_id": "2026-11-07-8000049456954"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Blonde",
+    "qty": 540,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Colombia",
+    "qty": 760,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Espresso",
+    "qty": 1320,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "House Blend",
+    "qty": 360,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Pike Place",
+    "qty": 900,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Guatemala",
+    "qty": 180,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Breakfast",
+    "qty": 684,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Italian Style",
+    "qty": 600,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Ristretto",
+    "qty": 252,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Starbucks vanilla",
+    "qty": 252,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-05",
+    "sku": "Starbucks caramel",
+    "qty": 252,
+    "status": "in_transit",
+    "batch_id": "2026-12-05_8000051025339"
   }
 ]
