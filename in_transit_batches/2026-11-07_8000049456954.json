@@ -1,6 +1,6 @@
 {
   "batch_id": "2026-11-07-8000049456954",
-  "status": "in_transit",
+  "status": "arrived_packhai",
   "shipment_date": "2026-11-07",
   "carrier": "速通物流",
   "tracking_number": "8000049456954",
@@ -16,7 +16,7 @@
       "expiry_date": "2027-07-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 13680,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     },
     {
       "date": "2026-11-07",
@@ -26,7 +26,7 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 30780,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     },
     {
       "date": "2026-11-07",
@@ -36,7 +36,7 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 17100,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     },
     {
       "date": "2026-11-07",
@@ -46,7 +46,7 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 6840,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     },
     {
       "date": "2026-11-07",
@@ -56,7 +56,7 @@
       "expiry_date": "2027-05-01",
       "unit_price_rmb": 28,
       "amount_rmb": 6720,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     },
     {
       "date": "2026-11-07",
@@ -66,7 +66,7 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 12528,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     },
     {
       "date": "2026-11-07",
@@ -76,7 +76,7 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 5568,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     },
     {
       "date": "2026-11-07",
@@ -86,7 +86,7 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 18792,
-      "status": "in_transit"
+      "status": "arrived_packhai"
     }
   ]
 }

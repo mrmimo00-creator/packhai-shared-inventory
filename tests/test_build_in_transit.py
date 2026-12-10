@@ -27,7 +27,7 @@ class BuildTests(unittest.TestCase):
     def test_statuses(self):
         for status in ("in_transit", "arrived_packhai", "received"):
             rows = self.run_build([self.batch(status)])
-            self.assertEqual(len(rows), 0 if status == "received" else 1)
+            self.assertEqual([r["status"] for r in rows], [] if status == "received" else [status])
 
     def test_same_sku_preserves_batches_and_dates(self):
         other = self.batch(batch_id="batch-b")
@@ -62,5 +62,21 @@ class BuildTests(unittest.TestCase):
     def test_november_seventh_batch(self):
         batch = json.loads((ROOT / "in_transit_batches/2026-11-07_8000049456954.json").read_text())
         rows = self.run_build([batch])
-        self.assertEqual(sum(r["qty"] for r in rows), 3912)
-        self.assertTrue(all(r["status"] == "in_transit" for r in rows))
+        self.assertEqual(batch["tracking_number"], "8000049456954")
+        self.assertEqual(batch["batch_id"], "2026-11-07-8000049456954")
+        quantities = {"Caffè Verona": 480, "Espresso": 1080, "House Blend": 600,
+                      "Pike Place": 240, "Guatemala": 240, "Italian Style": 432,
+                      "Starbucks vanilla": 192, "Starbucks caramel": 648}
+        self.assertEqual(len(batch["items"]), 8)
+        self.assertEqual(batch["total_qty"], 3912)
+        self.assertEqual({i["sku"]: i["qty"] for i in batch["items"]}, quantities)
+        expected = [(i["sku"], i["qty"], i.get("status", batch["status"]))
+                    for i in batch["items"] if i.get("status", batch["status"]) != "received"]
+        self.assertCountEqual([(r["sku"], r["qty"], r["status"]) for r in rows], expected)
+
+    def test_partially_received_batch(self):
+        batch = self.batch("arrived_packhai")
+        batch["items"] = [dict(sku="A", qty=4, status="received"), dict(sku="B", qty=6)]
+        rows = self.run_build([batch])
+        self.assertEqual([(r["sku"], r["qty"], r["status"]) for r in rows],
+                         [("B", 6, "arrived_packhai")])
