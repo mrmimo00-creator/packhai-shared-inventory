@@ -3,56 +3,56 @@
     "date": "2026-11-07",
     "sku": "Caffè Verona",
     "qty": 480,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
     "date": "2026-11-07",
     "sku": "Espresso",
     "qty": 1080,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
     "date": "2026-11-07",
     "sku": "House Blend",
     "qty": 600,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
     "date": "2026-11-07",
     "sku": "Pike Place",
     "qty": 240,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
     "date": "2026-11-07",
     "sku": "Guatemala",
     "qty": 240,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
     "date": "2026-11-07",
     "sku": "Italian Style",
     "qty": 432,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
     "date": "2026-11-07",
     "sku": "Starbucks vanilla",
     "qty": 192,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
     "date": "2026-11-07",
     "sku": "Starbucks caramel",
     "qty": 648,
-    "status": "in_transit",
+    "status": "arrived_packhai",
     "batch_id": "2026-11-07-8000049456954"
   },
   {
