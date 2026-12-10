@@ -16,7 +16,15 @@
       "expiry_date": "2027-07-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 13680,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 232
+        }
+      }
     },
     {
       "date": "2026-11-07",
@@ -26,7 +34,15 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 30780,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 5
+        }
+      }
     },
     {
       "date": "2026-11-07",
@@ -36,7 +52,15 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 17100,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 5
+        }
+      }
     },
     {
       "date": "2026-11-07",
@@ -46,7 +70,15 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 6840,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 3
+        }
+      }
     },
     {
       "date": "2026-11-07",
@@ -56,7 +88,15 @@
       "expiry_date": "2027-05-01",
       "unit_price_rmb": 28,
       "amount_rmb": 6720,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 5
+        }
+      }
     },
     {
       "date": "2026-11-07",
@@ -66,7 +106,15 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 12528,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 82
+        }
+      }
     },
     {
       "date": "2026-11-07",
@@ -76,7 +124,15 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 5568,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 472
+        }
+      }
     },
     {
       "date": "2026-11-07",
@@ -86,7 +142,15 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 18792,
-      "status": "arrived_packhai"
+      "status": "arrived_packhai",
+      "receipt_check": {
+        "arrived_date": "2026-12-10",
+        "baseline": {
+          "date": "2026-12-09",
+          "captured_at": "2026-12-09T09:10:29.661652+07:00",
+          "stock": 198
+        }
+      }
     }
   ]
 }
