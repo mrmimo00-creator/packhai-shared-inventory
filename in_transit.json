@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "sku": "Caffè Verona",
-    "qty": 480,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
-    "date": "2026-11-07",
-    "sku": "Espresso",
-    "qty": 1080,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
-    "date": "2026-11-07",
-    "sku": "Starbucks vanilla",
-    "qty": 192,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
-    "date": "2026-11-07",
-    "sku": "Starbucks caramel",
-    "qty": 648,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
     "date": "2026-12-05",
     "sku": "Blonde",
     "qty": 540,
