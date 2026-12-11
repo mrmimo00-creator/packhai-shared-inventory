@@ -15,34 +15,6 @@
   },
   {
     "date": "2026-11-07",
-    "sku": "House Blend",
-    "qty": 600,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
-    "date": "2026-11-07",
-    "sku": "Pike Place",
-    "qty": 240,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
-    "date": "2026-11-07",
-    "sku": "Guatemala",
-    "qty": 240,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
-    "date": "2026-11-07",
-    "sku": "Italian Style",
-    "qty": 432,
-    "status": "arrived_packhai",
-    "batch_id": "2026-11-07-8000049456954"
-  },
-  {
-    "date": "2026-11-07",
     "sku": "Starbucks vanilla",
     "qty": 192,
     "status": "arrived_packhai",

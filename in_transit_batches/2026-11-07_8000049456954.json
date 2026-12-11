@@ -52,14 +52,17 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 17100,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 5
-        }
+        },
+        "received_at": "2026-12-11T15:15:14.426533+07:00",
+        "inferred_qty": 596,
+        "outbound_qty": 7
       }
     },
     {
@@ -70,14 +73,17 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 6840,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 3
-        }
+        },
+        "received_at": "2026-12-11T15:15:14.426533+07:00",
+        "inferred_qty": 235,
+        "outbound_qty": 7
       }
     },
     {
@@ -88,14 +94,17 @@
       "expiry_date": "2027-05-01",
       "unit_price_rmb": 28,
       "amount_rmb": 6720,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 5
-        }
+        },
+        "received_at": "2026-12-11T15:15:14.426533+07:00",
+        "inferred_qty": 234,
+        "outbound_qty": 6
       }
     },
     {
@@ -106,14 +115,17 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 12528,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 82
-        }
+        },
+        "received_at": "2026-12-11T15:15:14.426533+07:00",
+        "inferred_qty": 429,
+        "outbound_qty": 25
       }
     },
     {
