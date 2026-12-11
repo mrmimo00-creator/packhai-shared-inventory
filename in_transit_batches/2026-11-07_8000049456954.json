@@ -1,6 +1,6 @@
 {
   "batch_id": "2026-11-07-8000049456954",
-  "status": "arrived_packhai",
+  "status": "received",
   "shipment_date": "2026-11-07",
   "carrier": "速通物流",
   "tracking_number": "8000049456954",
@@ -16,14 +16,22 @@
       "expiry_date": "2027-07-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 13680,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 232
-        }
+        },
+        "received_at": "2026-12-11T15:06:07+07:00",
+        "stock_in_document": "IE4052281",
+        "approved_lots": [
+          {
+            "qty": 480,
+            "expiry_date": "2027-07-22"
+          }
+        ]
       }
     },
     {
@@ -34,14 +42,34 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 28.5,
       "amount_rmb": 30780,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 5
-        }
+        },
+        "received_at": "2026-12-11T15:06:07+07:00",
+        "stock_in_document": "IE4052281",
+        "approved_lots": [
+          {
+            "qty": 360,
+            "expiry_date": "2027-09-24"
+          },
+          {
+            "qty": 120,
+            "expiry_date": "2027-11-06"
+          },
+          {
+            "qty": 240,
+            "expiry_date": "2027-10-06"
+          },
+          {
+            "qty": 360,
+            "expiry_date": "2027-09-02"
+          }
+        ]
       }
     },
     {
@@ -136,14 +164,26 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 5568,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 472
-        }
+        },
+        "received_at": "2026-12-11T15:06:07+07:00",
+        "stock_in_document": "IE4052281",
+        "approved_lots": [
+          {
+            "qty": 156,
+            "expiry_date": "2027-11-01"
+          },
+          {
+            "qty": 36,
+            "expiry_date": "2027-10-12"
+          }
+        ]
       }
     },
     {
@@ -154,14 +194,22 @@
       "expiry_date": "2027-10-01",
       "unit_price_rmb": 29,
       "amount_rmb": 18792,
-      "status": "arrived_packhai",
+      "status": "received",
       "receipt_check": {
         "arrived_date": "2026-12-10",
         "baseline": {
           "date": "2026-12-09",
           "captured_at": "2026-12-09T09:10:29.661652+07:00",
           "stock": 198
-        }
+        },
+        "received_at": "2026-12-11T15:06:07+07:00",
+        "stock_in_document": "IE4052281",
+        "approved_lots": [
+          {
+            "qty": 648,
+            "expiry_date": "2027-10-29"
+          }
+        ]
       }
     }
   ]
