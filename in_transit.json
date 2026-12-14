@@ -75,5 +75,26 @@
     "qty": 252,
     "status": "in_transit",
     "batch_id": "2026-12-05_8000051025339"
+  },
+  {
+    "date": "2026-12-14",
+    "sku": "CLASSICO",
+    "qty": 360,
+    "status": "in_transit",
+    "batch_id": "2026-12-14_illy"
+  },
+  {
+    "date": "2026-12-14",
+    "sku": "INTENSO",
+    "qty": 360,
+    "status": "in_transit",
+    "batch_id": "2026-12-14_illy"
+  },
+  {
+    "date": "2026-12-14",
+    "sku": "FORTE",
+    "qty": 360,
+    "status": "in_transit",
+    "batch_id": "2026-12-14_illy"
   }
 ]
