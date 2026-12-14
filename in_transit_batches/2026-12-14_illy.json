@@ -1,0 +1,34 @@
+{
+  "batch_id": "2026-12-14_illy",
+  "brand": "illy",
+  "shipment_date": "2026-12-14",
+  "status": "in_transit",
+  "quantity_unit": "盒",
+  "total_qty": 1080,
+  "items": [
+    {
+      "date": "2026-12-14",
+      "sku": "CLASSICO",
+      "source_sku": "illy-0041",
+      "barcode": "8003753158679",
+      "qty": 360,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-14",
+      "sku": "INTENSO",
+      "source_sku": "illy-0042",
+      "barcode": "8003753158761",
+      "qty": 360,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-14",
+      "sku": "FORTE",
+      "source_sku": "illy-0039",
+      "barcode": "8003753158709",
+      "qty": 360,
+      "status": "in_transit"
+    }
+  ]
+}
