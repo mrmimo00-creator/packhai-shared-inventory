@@ -96,5 +96,75 @@
     "qty": 360,
     "status": "in_transit",
     "batch_id": "2026-12-14_illy"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Blonde",
+    "qty": 540,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Caffè Verona",
+    "qty": 1056,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Colombia",
+    "qty": 984,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Espresso",
+    "qty": 1956,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "House Blend",
+    "qty": 984,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Pike Place",
+    "qty": 540,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Breakfast",
+    "qty": 252,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Italian Style",
+    "qty": 528,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Ristretto",
+    "qty": 264,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
+  },
+  {
+    "date": "2026-12-23",
+    "sku": "Decaf Espresso",
+    "qty": 252,
+    "status": "in_transit",
+    "batch_id": "2026-12-23_10350003322"
   }
 ]
