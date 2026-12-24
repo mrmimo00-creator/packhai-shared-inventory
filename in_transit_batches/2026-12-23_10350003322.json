@@ -1,0 +1,114 @@
+{
+  "batch_id": "2026-12-23_10350003322",
+  "status": "in_transit",
+  "shipment_date": "2026-12-23",
+  "carrier": "创运物流",
+  "tracking_number": "10350003322",
+  "package_count": 2,
+  "package_unit": "托",
+  "total_qty": 7356,
+  "quantity_unit": "盒",
+  "total_amount_rmb": 210294,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Blonde Espresso Roast",
+      "sku": "Blonde",
+      "qty": 540,
+      "expiry_date": "2027-11-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 15390,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Caffe Verona",
+      "sku": "Caffè Verona",
+      "qty": 1056,
+      "expiry_date": "2027-12-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 30096,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Single Origin Colombia",
+      "sku": "Colombia",
+      "qty": 984,
+      "expiry_date": "2027-12-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 28044,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Espresso Roast",
+      "sku": "Espresso",
+      "qty": 1956,
+      "expiry_date": "2027-11-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 55746,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks House Blend Lungo",
+      "sku": "House Blend",
+      "qty": 984,
+      "expiry_date": "2027-12-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 28044,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Pike Place Roast Lungo",
+      "sku": "Pike Place",
+      "qty": 540,
+      "expiry_date": "2027-12-01",
+      "unit_price_rmb": 28.5,
+      "amount_rmb": 15390,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Coffee Breakfast Blend",
+      "sku": "Breakfast",
+      "qty": 252,
+      "expiry_date": "2027-09-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 7308,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Coffee Italian Style",
+      "sku": "Italian Style",
+      "qty": 528,
+      "expiry_date": "2027-12-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 15312,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Coffee Ristretto Shot",
+      "sku": "Ristretto",
+      "qty": 264,
+      "expiry_date": "2027-08-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 7656,
+      "status": "in_transit"
+    },
+    {
+      "date": "2026-12-23",
+      "product_name": "Starbucks Coffee Decaffeinato Espresso Roast",
+      "sku": "Decaf Espresso",
+      "qty": 252,
+      "expiry_date": "2027-07-01",
+      "unit_price_rmb": 29,
+      "amount_rmb": 7308,
+      "status": "in_transit"
+    }
+  ]
+}
